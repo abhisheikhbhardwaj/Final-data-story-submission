@@ -1,0 +1,103 @@
+line,naptan_id,station_name,lat,lon,zone,step_free_to_platform,step_free_to_train,access_via_lift,accessible_note,additional_props_raw
+central,940GZZLUEPG,Epping,51.69368,0.113767,6,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUTHB,Theydon Bois,51.671759,0.103085,6,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUDBN,Debden,51.645386,0.083782,6,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLULGN,Loughton,51.641443,0.055476,6,,,,,{}
+central,940GZZLUBKH,Buckhurst Hill,51.626605,0.046757,5,,,,,
+central,940GZZLUWOF,Woodford,51.606899,0.03397,4,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUSWF,South Woodford,51.591907,0.027338,4,,,,,
+central,940GZZLUSNB,Snaresbrook,51.580678,0.02144,4,,,,,{}
+central,940GZZLULYS,Leytonstone,51.568324,0.008194,3+4,,,,,{}
+central,940GZZLULYN,Leyton,51.556589,-0.005523,3,,,,,{}
+central,940GZZLUSTD,Stratford,51.541806,-0.003458,2/3,,,,,{}
+central,940GZZLUMED,Mile End,51.525122,-0.03364,2,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUBLG,Bethnal Green,51.527222,-0.055506,2,,,,,{}
+central,940GZZLULVT,Liverpool Street,51.517372,-0.083182,1,,,,,{}
+central,940GZZLUBNK,Bank,51.513356,-0.088899,1,,,,,{}
+central,940GZZLUSPU,St. Paul's,51.514936,-0.097567,1,,,,,{}
+central,940GZZLUCHL,Chancery Lane,51.518247,-0.111583,1,,,,,{}
+central,940GZZLUHBN,Holborn,51.51758,-0.120475,1,,,,,{}
+central,940GZZLUTCR,Tottenham Court Road,51.516426,-0.13041,1,,,,,{}
+central,940GZZLUOXC,Oxford Circus,51.515224,-0.141903,1,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUBND,Bond Street,51.514304,-0.149723,1,,,,,{}
+central,940GZZLUMBA,Marble Arch,51.513424,-0.158953,1,,,,,{}
+central,940GZZLULGT,Lancaster Gate,51.511723,-0.175494,1,,,,,{}
+central,940GZZLUQWY,Queensway,51.510312,-0.187152,1,,,,,{}
+central,940GZZLUNHG,Notting Hill Gate,51.509128,-0.196104,1+2,,,,,{}
+central,940GZZLUHPK,Holland Park,51.507143,-0.205679,2,,,,,{}
+central,940GZZLUSBC,Shepherd's Bush (Central),51.504376,-0.218813,2,,,,,
+central,940GZZLUWCY,White City,51.511959,-0.224297,2,,,,,{}
+central,940GZZLUEAN,East Acton,51.516612,-0.247248,2,,,,,{}
+central,940GZZLUNAN,North Acton,51.523524,-0.259755,2+3,,,,,{}
+central,940GZZLUHGR,Hanger Lane,51.530177,-0.292704,3,,,,,{}
+central,940GZZLUPVL,Perivale,51.536717,-0.323446,4,,,,,{}
+central,940GZZLUGFD,Greenford,51.542424,-0.34605,4,,,,,{}
+central,940GZZLUNHT,Northolt,51.548236,-0.368699,5,,,,,
+central,940GZZLUSRP,South Ruislip,51.556853,-0.398915,5,,,,,{}
+central,940GZZLURSG,Ruislip Gardens,51.560736,-0.41071,5,,,,,
+central,940GZZLUWRP,West Ruislip,51.569688,-0.437886,6,,,,,
+central,940GZZLUHLT,Hainault,51.603659,0.093482,4,,,Yes,,"{""AccessViaLift"": ""Yes""}"
+central,940GZZLUFLP,Fairlop,51.595618,0.091004,4,,,,,{}
+central,940GZZLUBKE,Barkingside,51.585689,0.088585,4,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUNBP,Newbury Park,51.575726,0.090004,4,,,,,{}
+central,940GZZLUGTH,Gants Hill,51.576544,0.066185,4,,,,,{}
+central,940GZZLURBG,Redbridge,51.576243,0.04536,4,,,,,{}
+central,940GZZLUWSD,Wanstead,51.575501,0.028527,4,,,,,{}
+central,940GZZLUGGH,Grange Hill,51.613378,0.092066,4,,,,,{}
+central,940GZZLUCWL,Chigwell,51.617916,0.075041,4,,,,,{}
+central,940GZZLURVY,Roding Valley,51.617199,0.043647,4,,,No,,"{""AccessViaLift"": ""No""}"
+central,940GZZLUWTA,West Acton,51.518001,-0.28098,3,,,,,
+central,940GZZLUEBY,Ealing Broadway,51.515017,-0.301457,3,,,,,
+piccadilly,940GZZLUCKS,Cockfosters,51.65152,-0.149171,5,,,,,
+piccadilly,940GZZLUOAK,Oakwood,51.647726,-0.132182,5,,,,,
+piccadilly,940GZZLUSGT,Southgate,51.632315,-0.127816,4,,,,,
+piccadilly,940GZZLUASG,Arnos Grove,51.616446,-0.133062,4,,,,,
+piccadilly,940GZZLUBDS,Bounds Green,51.607034,-0.124235,3+4,,,,,
+piccadilly,940GZZLUWOG,Wood Green,51.597479,-0.109886,3,,,,,
+piccadilly,940GZZLUTPN,Turnpike Lane,51.590272,-0.102953,3,,,,,
+piccadilly,940GZZLUMRH,Manor House,51.570738,-0.096118,2+3,,,,,
+piccadilly,940GZZLUFPK,Finsbury Park,51.564158,-0.106825,2,,,,,
+piccadilly,940GZZLUASL,Arsenal,51.558655,-0.107457,2,,,,,{}
+piccadilly,940GZZLUHWY,Holloway Road,51.552697,-0.113244,2,,,,,
+piccadilly,940GZZLUCAR,Caledonian Road,51.548519,-0.118493,2,,,Yes,,"{""AccessViaLift"": ""Yes""}"
+piccadilly,940GZZLUKSX,King's Cross St. Pancras,51.530663,-0.123194,1,,,,,{}
+piccadilly,940GZZLURSQ,Russell Square,51.523073,-0.124285,1,,,,,{}
+piccadilly,940GZZLUHBN,Holborn,51.51758,-0.120475,1,,,,,{}
+piccadilly,940GZZLUCGN,Covent Garden,51.513093,-0.124436,1,,,,,
+piccadilly,940GZZLULSQ,Leicester Square,51.511386,-0.128426,1,,,,,{}
+piccadilly,940GZZLUPCC,Piccadilly Circus,51.51005,-0.133798,1,,,,,{}
+piccadilly,940GZZLUGPK,Green Park,51.506947,-0.142787,1,,,Yes,,"{""AccessViaLift"": ""Yes""}"
+piccadilly,940GZZLUHPC,Hyde Park Corner,51.503035,-0.152441,1,,,,,{}
+piccadilly,940GZZLUKNB,Knightsbridge,51.501669,-0.160508,1,,,,,{}
+piccadilly,940GZZLUSKS,South Kensington,51.494094,-0.174138,1,,,No,,"{""AccessViaLift"": ""No""}"
+piccadilly,940GZZLUGTR,Gloucester Road,51.494316,-0.182658,1,,,,,{}
+piccadilly,940GZZLUECT,Earl's Court,51.492063,-0.193378,1+2,,,Yes,,"{""AccessViaLift"": ""Yes""}"
+piccadilly,940GZZLUBSC,Barons Court,51.490311,-0.213427,2,,,No,,"{""AccessViaLift"": ""No""}"
+piccadilly,940GZZLUHSD,Hammersmith (Dist&Picc Line),51.4923,-0.22362,2,,,,,
+piccadilly,940GZZLUTNG,Turnham Green,51.495148,-0.254555,2+3,,,,,
+piccadilly,940GZZLUACT,Acton Town,51.503057,-0.280462,3,,,Yes,,"{""AccessViaLift"": ""Yes""}"
+piccadilly,940GZZLUECM,Ealing Common,51.51014,-0.288265,3,,,No,,"{""AccessViaLift"": ""No""}"
+piccadilly,940GZZLUNEN,North Ealing,51.517505,-0.288868,3,,,,,{}
+piccadilly,940GZZLUPKR,Park Royal,51.527123,-0.284341,3,,,,,{}
+piccadilly,940GZZLUALP,Alperton,51.540627,-0.29961,4,,,,,{}
+piccadilly,940GZZLUSUT,Sudbury Town,51.550815,-0.315745,4,,,No,,"{""AccessViaLift"": ""No""}"
+piccadilly,940GZZLUSUH,Sudbury Hill,51.556946,-0.336435,4,,,,,{}
+piccadilly,940GZZLUSHH,South Harrow,51.564888,-0.352492,5,,,,,
+piccadilly,940GZZLURYL,Rayners Lane,51.575147,-0.371127,5,,,,,
+piccadilly,940GZZLUEAE,Eastcote,51.576506,-0.397373,5,,,,,
+piccadilly,940GZZLURSM,Ruislip Manor,51.573202,-0.412973,6,,,,,{}
+piccadilly,940GZZLURSP,Ruislip,51.571354,-0.421898,6,,,No,,"{""AccessViaLift"": ""No""}"
+piccadilly,940GZZLUICK,Ickenham,51.561992,-0.442001,6,,,,,{}
+piccadilly,940GZZLUHGD,Hillingdon,51.553715,-0.449828,6,,,,,
+piccadilly,940GZZLUUXB,Uxbridge,51.546565,-0.477949,6,,,,,
+piccadilly,940GZZLUSEA,South Ealing,51.501003,-0.307424,3,,,,,
+piccadilly,940GZZLUNFD,Northfields,51.499319,-0.314719,3,,,,,
+piccadilly,940GZZLUBOS,Boston Manor,51.495635,-0.324939,4,,,,,
+piccadilly,940GZZLUOSY,Osterley,51.481274,-0.352224,4,,,,,
+piccadilly,940GZZLUHWE,Hounslow East,51.473213,-0.356474,4,,,,,
+piccadilly,940GZZLUHWC,Hounslow Central,51.471295,-0.366578,4,,,,,
+piccadilly,940GZZLUHWT,Hounslow West,51.473469,-0.386544,5,,,,,
+piccadilly,940GZZLUHNX,Hatton Cross,51.466747,-0.423191,5+6,,,,,
+piccadilly,940GZZLUHRC,Heathrow Terminals 2 & 3,51.471235,-0.452265,6,,,,,
+piccadilly,940GZZLUHR5,Heathrow Terminal 5,51.470052,-0.49056,6,,,,,{}
+piccadilly,940GZZLUHR4,Heathrow Terminal 4,51.458524,-0.445771,6,,,,,{}
